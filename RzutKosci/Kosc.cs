@@ -25,7 +25,7 @@ public class Kosc
     {
         if (!Dostepna)
         {
-            return 0;
+            return LiczbaOczek;
         }
 
         LiczbaOczek = Random.Shared.Next(1, 7);
