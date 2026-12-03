@@ -13,12 +13,20 @@
                    Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
-                   Aspect="AspectFit" />
+                   Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnKoscTapped" />
+                </Image.GestureRecognizers>
+            </Image>
             <Image x:Name="Kosc2"
                    Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
-                   Aspect="AspectFit" />
+                   Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnKoscTapped" />
+                </Image.GestureRecognizers>
+            </Image>
         </HorizontalStackLayout>
 
         <HorizontalStackLayout HorizontalOptions="Center"
@@ -27,17 +35,29 @@
                    Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
-                   Aspect="AspectFit" />
+                   Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnKoscTapped" />
+                </Image.GestureRecognizers>
+            </Image>
             <Image x:Name="Kosc4"
                    Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
-                   Aspect="AspectFit" />
+                   Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnKoscTapped" />
+                </Image.GestureRecognizers>
+            </Image>
             <Image x:Name="Kosc5"
                    Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
-                   Aspect="AspectFit" />
+                   Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnKoscTapped" />
+                </Image.GestureRecognizers>
+            </Image>
         </HorizontalStackLayout>
 
         <Button Text="RZUT"

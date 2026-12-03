@@ -29,6 +29,14 @@
 
             WynikEntry.Text = suma.ToString();
         }
+
+        private void OnKoscTapped(object sender, TappedEventArgs e)
+        {
+            if (sender is Image { BindingContext: Kosc kosc })
+            {
+                kosc.PrzelaczDostepnosc();
+            }
+        }
     }
 
     }

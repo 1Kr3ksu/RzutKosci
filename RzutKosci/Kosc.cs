@@ -12,6 +12,13 @@ public class Kosc
     {
         this.obraz = obraz;
         LiczbaOczek = 0;
+        obraz.BindingContext = this;
+    }
+
+    public void PrzelaczDostepnosc()
+    {
+        Dostepna = !Dostepna;
+        obraz.Opacity = Dostepna ? 1.0 : 0.5;
     }
 
     public int Rzut()
