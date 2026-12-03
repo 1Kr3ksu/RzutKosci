@@ -9,11 +9,13 @@
 
         <HorizontalStackLayout HorizontalOptions="Center"
                                Spacing="8">
-            <Image Source="kosc0.png"
+            <Image x:Name="Kosc1"
+                   Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
                    Aspect="AspectFit" />
-            <Image Source="kosc0.png"
+            <Image x:Name="Kosc2"
+                   Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
                    Aspect="AspectFit" />
@@ -21,15 +23,18 @@
 
         <HorizontalStackLayout HorizontalOptions="Center"
                                Spacing="8">
-            <Image Source="kosc0.png"
+            <Image x:Name="Kosc3"
+                   Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
                    Aspect="AspectFit" />
-            <Image Source="kosc0.png"
+            <Image x:Name="Kosc4"
+                   Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
                    Aspect="AspectFit" />
-            <Image Source="kosc0.png"
+            <Image x:Name="Kosc5"
+                   Source="kosc0.png"
                    HeightRequest="48"
                    WidthRequest="48"
                    Aspect="AspectFit" />
@@ -41,9 +46,11 @@
                 HeightRequest="32"
                 Padding="0"
                 HorizontalOptions="Center"
-                BackgroundColor="#ED275021"/>
+                BackgroundColor="#ED275021"
+                Clicked="OnRzutClicked"/>
 
-        <Entry Text="0"
+        <Entry x:Name="WynikEntry"
+               Text="0"
                IsReadOnly="True"
                FontSize="16"
                TextColor="Black"
