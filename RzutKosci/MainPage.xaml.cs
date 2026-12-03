@@ -18,6 +18,8 @@
                 new Kosc(Kosc4),
                 new Kosc(Kosc5)
             ];
+
+            AktualizujStanPrzyciskuRzutu();
         }
         private void OnRzutClicked(object sender, EventArgs e)
         {
@@ -30,11 +32,27 @@
             WynikEntry.Text = suma.ToString();
         }
 
+        private void AktualizujStanPrzyciskuRzutu()
+        {
+            bool czyJakasKoscDostepna = false;
+            foreach (Kosc kosc in dostepneKosci)
+            {
+                if (kosc.Dostepna)
+                {
+                    czyJakasKoscDostepna = true;
+                    break;
+                }
+            }
+
+            RzutButton.IsEnabled = czyJakasKoscDostepna;
+        }
+
         private void OnKoscTapped(object sender, TappedEventArgs e)
         {
             if (sender is Image { BindingContext: Kosc kosc })
             {
                 kosc.PrzelaczDostepnosc();
+                AktualizujStanPrzyciskuRzutu();
             }
         }
     }

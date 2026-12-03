@@ -11,8 +11,8 @@
                                Spacing="8">
             <Image x:Name="Kosc1"
                    Source="kosc0.png"
-                   HeightRequest="48"
-                   WidthRequest="48"
+                   HeightRequest="70"
+                   WidthRequest="70"
                    Aspect="AspectFit">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnKoscTapped" />
@@ -20,8 +20,8 @@
             </Image>
             <Image x:Name="Kosc2"
                    Source="kosc0.png"
-                   HeightRequest="48"
-                   WidthRequest="48"
+                  HeightRequest="70"
+                  WidthRequest="70"
                    Aspect="AspectFit">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnKoscTapped" />
@@ -33,8 +33,8 @@
                                Spacing="8">
             <Image x:Name="Kosc3"
                    Source="kosc0.png"
-                   HeightRequest="48"
-                   WidthRequest="48"
+                    HeightRequest="70"
+                    WidthRequest="70"
                    Aspect="AspectFit">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnKoscTapped" />
@@ -42,8 +42,8 @@
             </Image>
             <Image x:Name="Kosc4"
                    Source="kosc0.png"
-                   HeightRequest="48"
-                   WidthRequest="48"
+                    HeightRequest="70"
+                    WidthRequest="70"
                    Aspect="AspectFit">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnKoscTapped" />
@@ -51,8 +51,8 @@
             </Image>
             <Image x:Name="Kosc5"
                    Source="kosc0.png"
-                   HeightRequest="48"
-                   WidthRequest="48"
+                    HeightRequest="70"
+                    WidthRequest="70"
                    Aspect="AspectFit">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnKoscTapped" />
@@ -60,19 +60,21 @@
             </Image>
         </HorizontalStackLayout>
 
-        <Button Text="RZUT"
-                FontSize="8"
+        <Button x:Name="RzutButton"
+                Text="RZUT"
+                FontSize="15"
                 WidthRequest="48"
                 HeightRequest="32"
                 Padding="0"
                 HorizontalOptions="Center"
-                BackgroundColor="#ED275021"
+                BackgroundColor="#16851A"
                 Clicked="OnRzutClicked"/>
 
         <Entry x:Name="WynikEntry"
                Text="0"
                IsReadOnly="True"
                FontSize="16"
+                FontAttributes="Bold"
                TextColor="Black"
                BackgroundColor="Transparent"
                WidthRequest="48"
